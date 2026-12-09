@@ -28,14 +28,14 @@ targets:
     mode: development
     default: true
     workspace:
-      host: https://adb-7405613254021564.4.azuredatabricks.net
+      host:  https://adb-7405614578694094.14.azuredatabricks.net
     variables:
       catalog: coe_zurich_workspace
       schema: ${workspace.current_user.short_name}
   prod:
     mode: production
     workspace:
-      host: https://adb-7405613254021564.4.azuredatabricks.net
+      host: https://adb-7405614578694094.14.azuredatabricks.net
       # We explicitly deploy to /Workspace/Users/2000195759@hexaware.com to make sure we only have a single copy.
       root_path: /Workspace/Users/2000195759@hexaware.com/.bundle/${bundle.name}/${bundle.target}
     variables:
